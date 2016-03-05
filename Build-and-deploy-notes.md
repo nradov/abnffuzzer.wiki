@@ -3,3 +3,5 @@
 [Deploying to OSSRH with Apache Maven](http://central.sonatype.org/pages/apache-maven.html)
 
 [Error: Permission denied (publickey)](https://help.github.com/articles/error-permission-denied-publickey/)
+
+[Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
