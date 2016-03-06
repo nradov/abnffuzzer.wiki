@@ -5,3 +5,5 @@
 [Error: Permission denied (publickey)](https://help.github.com/articles/error-permission-denied-publickey/)
 
 [Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
+
+mvn -Dusername={username} -Dpassword={password} release:perform
